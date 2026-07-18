@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi, I'm Atakan
 
-<!--
-**atakanerdim/atakanerdim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Sc. student in **Robotics, Cognition & Intelligence** at TU Munich, working across machine learning, computer vision, and LLM post-training. I like taking models all the way from training to something that actually ships.
 
-Here are some ideas to get you started:
+### Currently
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Writing my master's thesis, *Brick by Brick: Reinforcement Learning with Verifiable Rewards for Spatial Reasoning in Language Models* — teaching LLMs to generate physically valid LEGO-style structures. An SFT baseline, then GRPO post-training with fully machine-checkable physics rewards, so reward hacking is impossible by design. Built with PyTorch, Hugging Face Transformers, Slurm and Weights & Biases.
+
+### Selected work
+
+- **SmartyHomy** — multilingual smart-home content platform: Astro on Cloudflare Pages, 8-language i18n from a single source-of-truth dictionary, automated publishing with GitHub Actions → https://github.com/atakanerdim/smartyhomy
+- **Faceless video pipeline** (private) — JSON in, publish-ready MP4 out: Python + FFmpeg render engine with ~3x faster renders, agentic content generation on the Claude API
+- **YouTube finance bot** (private) — serverless daily video summaries via Gemini multimodal analysis, delivered over Telegram at $0/month
+- **Vision-based UAV landing** (B.Sc. thesis) — precision landing in GPS-denied environments with a single RGB camera: HSV + Circular Hough detection fused for robustness, PD velocity control, validated in real flight tests
+
+### Stack
+
+Python · PyTorch · Hugging Face · MATLAB / Simulink · C/C++ · JavaScript / Node.js · React · Docker · GitHub Actions · Google Cloud · Cloudflare · Slurm · Weights & Biases
+
+### Before TUM
+
+SCADA systems engineering at Siemens · technical integration at Mercedes-Benz · co-founder of a shared shopping-list app accepted into the Zemin İstanbul incubator · B.Sc. Control & Automation Engineering at ITU
