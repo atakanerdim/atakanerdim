@@ -8,7 +8,7 @@ Writing my master's thesis, *Brick by Brick: Reinforcement Learning with Verifia
 
 ### Selected work
 
-- **SmartyHomy** — multilingual smart-home content platform: Astro on Cloudflare Pages, 8-language i18n from a single source-of-truth dictionary, automated publishing with GitHub Actions → https://github.com/atakanerdim/smartyhomy
+- **SmartyHomy** (private) — multilingual smart-home content platform: Astro on Cloudflare Pages, 8-language i18n from a single source-of-truth dictionary, automated publishing with GitHub Actions
 - **Faceless video pipeline** (private) — JSON in, publish-ready MP4 out: Python + FFmpeg render engine with ~3x faster renders, agentic content generation on the Claude API
 - **YouTube finance bot** (private) — serverless daily video summaries via Gemini multimodal analysis, delivered over Telegram at $0/month
 - **Vision-based UAV landing** (B.Sc. thesis) — precision landing in GPS-denied environments with a single RGB camera: HSV + Circular Hough detection fused for robustness, PD velocity control, validated in real flight tests
