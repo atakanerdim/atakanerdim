@@ -8,6 +8,7 @@ Writing my master's thesis, *Brick by Brick: Reinforcement Learning with Verifia
 
 ### Selected work
 
+- **agent-company** — twelve AI agents running a company inside one repository: daily GitHub Actions shifts, every change a pull request that self-merges when CI is green with no human approval, an immutable kernel the agents cannot edit, three-provider LLM fallback with a weekly health check, at $0/month → https://github.com/atakanerdim/agent-company
 - **SmartyHomy** (private) — multilingual smart-home content platform: Astro on Cloudflare Pages, 8-language i18n from a single source-of-truth dictionary, automated publishing with GitHub Actions
 - **Faceless video pipeline** (private) — JSON in, publish-ready MP4 out: Python + FFmpeg render engine with ~3x faster renders, agentic content generation on the Claude API
 - **YouTube finance bot** (private) — serverless daily video summaries via Gemini multimodal analysis, delivered over Telegram at $0/month
