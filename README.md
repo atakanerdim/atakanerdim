@@ -4,7 +4,7 @@ M.Sc. student in **Robotics, Cognition & Intelligence** at TU Munich, working ac
 
 ### Currently
 
-Writing my master's thesis, *Brick by Brick: Reinforcement Learning with Verifiable Rewards for Spatial Reasoning in Language Models* — teaching LLMs to generate physically valid LEGO-style structures. An SFT baseline, then GRPO post-training with fully machine-checkable physics rewards, so reward hacking is impossible by design. Built with PyTorch, Hugging Face Transformers, Slurm and Weights & Biases.
+Writing my master's thesis, *Building Stability into Language Models: Reinforcement Learning with Verifiable Rewards for Spatial Reasoning*: I train a language model to turn a text description into a brick structure that stands under its own weight. Supervised fine-tuning first, then GRPO post-training with a physics verifier's verdict as the reward. Built with PyTorch, Hugging Face Transformers, Slurm and Weights & Biases.
 
 ### Selected work
 
