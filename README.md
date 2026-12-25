@@ -1,6 +1,8 @@
 ## Hi, I'm Atakan
 
-M.Sc. student in **Robotics, Cognition & Intelligence** at TU Munich, working across machine learning, computer vision, and LLM post-training. I like taking models all the way from training to something that actually ships.
+M.Sc. student in **Robotics, Cognition, Intelligence** at TU Munich. I work on reinforcement learning for language models, and I like taking models all the way from training to something that ships.
+
+Portfolio with live demos: https://atakanerdim.github.io
 
 ### Currently
 
@@ -8,11 +10,16 @@ Writing my master's thesis, *Building Stability into Language Models: Reinforcem
 
 ### Selected work
 
-- **agent-company** — twelve AI agents running a company inside one repository: daily GitHub Actions shifts, every change a pull request that self-merges when CI is green with no human approval, an immutable kernel the agents cannot edit, three-provider LLM fallback with a weekly health check, at $0/month → https://github.com/atakanerdim/agent-company
-- **SmartyHomy** (private) — multilingual smart-home content platform: Astro on Cloudflare Pages, 8-language i18n from a single source-of-truth dictionary, automated publishing with GitHub Actions
-- **Faceless video pipeline** (private) — JSON in, publish-ready MP4 out: Python + FFmpeg render engine with ~3x faster renders, agentic content generation on the Claude API
-- **YouTube finance bot** (private) — serverless daily video summaries via Gemini multimodal analysis, delivered over Telegram at $0/month
-- **Vision-based UAV landing** (B.Sc. thesis) — precision landing in GPS-denied environments with a single RGB camera: HSV + Circular Hough detection fused for robustness, PD velocity control, validated in real flight tests → https://github.com/atakanerdim/vision-based-uav-landing
+- **Neuraldoku**: a sudoku rival that studies you. An AI called Doku guesses how long you will take and how each move will go, then learns from the guesses it got wrong. The solver is a network that was never told the rules. [Play](https://atakanerdim.github.io/neuraldoku/) · [code](https://github.com/atakanerdim/neuraldoku)
+- **Agent Company**: twelve LLM agents predict football scores, mark their own work, review each other and rewrite their own prompts. Every change is a pull request that merges when the tests pass; nobody approves it by hand. [Site](https://atakanerdim.github.io/agent-company/) · [code](https://github.com/atakanerdim/agent-company)
+- **Agent Capital**: eight LLM advisors get the same imaginary $100,000, the same rules and the same prices. The only difference between them is one paragraph of instructions. [Site](https://atakanerdim.github.io/agent-capital/) · [code](https://github.com/atakanerdim/agent-capital)
+- **Acı Biber** (private): an AI moderator for Turkish. It reads comments and messages, suggests a decision and a priority for each one, and leaves the last word to a person. [Site](https://acibiber.pages.dev/)
+- **Brimline** (private): music, microphone, timers, to-dos and a question box for a local language model, in one thin bar along the top of Windows 11. [Site](https://brimline.pages.dev/)
+- **Bon Minute** (private): hosts in France must have foreign guests fill in a police registration form. The guest does it on a phone in one of eight languages, and nothing typed into the form leaves the phone. [Site](https://bonminute.fr/)
+- **SmartyHomy** (private): guides for a smart home without a single hole in the wall, in eight languages, published on a schedule. [Site](https://smartyhomy.com/)
+- **Video pipeline** (private): one JSON file in, a finished narrated vertical video out, with subtitles timed to every word.
+- **YouTube finance bot** (private): serverless daily video summaries via Gemini multimodal analysis, delivered over Telegram.
+- **Vision-based UAV landing** (B.Sc. thesis): precision landing in GPS-denied environments with a single RGB camera. HSV and Circular Hough detection fused for robustness, PD velocity control, validated in real flight tests. [Code](https://github.com/atakanerdim/vision-based-uav-landing)
 
 ### Stack
 
